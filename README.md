@@ -182,3 +182,6 @@ Documented MongoDB database integration.
 
 ## Session Management
 Documented user speaking practice session management.
+
+## Speech Evaluation
+Documented AI-based speech evaluation process.
