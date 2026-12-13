@@ -179,3 +179,6 @@ Documented backend API architecture and request handling.
 
 ## Database Management
 Documented MongoDB database integration.
+
+## Session Management
+Documented user speaking practice session management.
