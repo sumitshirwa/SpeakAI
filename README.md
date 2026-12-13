@@ -194,3 +194,6 @@ Documented performance tracking and speaking analytics.
 
 ## Responsive Design
 Documented responsive frontend interface.
+
+## Error Handling
+Documented application error handling strategy.
