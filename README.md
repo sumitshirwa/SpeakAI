@@ -170,3 +170,6 @@ Documented frontend, backend and database architecture.
 
 ## Gemini AI Integration
 Documented AI-powered speech evaluation workflow.
+
+## Authentication
+Documented JWT-based authentication workflow.
