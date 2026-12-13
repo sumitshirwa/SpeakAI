@@ -188,3 +188,6 @@ Documented AI-based speech evaluation process.
 
 ## Personalized Feedback
 Documented AI-generated speaking feedback.
+
+## Analytics Dashboard
+Documented performance tracking and speaking analytics.
