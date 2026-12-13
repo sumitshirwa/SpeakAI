@@ -158,3 +158,6 @@ IIT Kharagpur | Metallurgical and Materials Engineering
 
 
 
+
+## Project Overview
+SpeakAI is an AI-powered speaking practice platform.
