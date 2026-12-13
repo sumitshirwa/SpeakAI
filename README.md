@@ -176,3 +176,6 @@ Documented JWT-based authentication workflow.
 
 ## REST API
 Documented backend API architecture and request handling.
+
+## Database Management
+Documented MongoDB database integration.
