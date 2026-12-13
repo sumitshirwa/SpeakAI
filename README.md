@@ -185,3 +185,6 @@ Documented user speaking practice session management.
 
 ## Speech Evaluation
 Documented AI-based speech evaluation process.
+
+## Personalized Feedback
+Documented AI-generated speaking feedback.
