@@ -173,3 +173,6 @@ Documented AI-powered speech evaluation workflow.
 
 ## Authentication
 Documented JWT-based authentication workflow.
+
+## REST API
+Documented backend API architecture and request handling.
