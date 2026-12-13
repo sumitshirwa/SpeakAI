@@ -200,3 +200,6 @@ Documented application error handling strategy.
 
 ## Testing
 Documented application testing approach.
+
+## Developer Setup
+Documented local development setup instructions.
