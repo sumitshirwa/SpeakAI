@@ -167,3 +167,6 @@ React.js, Node.js, Express.js, MongoDB, Tailwind CSS and Gemini AI.
 
 ## Application Architecture
 Documented frontend, backend and database architecture.
+
+## Gemini AI Integration
+Documented AI-powered speech evaluation workflow.
