@@ -161,3 +161,6 @@ IIT Kharagpur | Metallurgical and Materials Engineering
 
 ## Project Overview
 SpeakAI is an AI-powered speaking practice platform.
+
+## Technology Stack
+React.js, Node.js, Express.js, MongoDB, Tailwind CSS and Gemini AI.
